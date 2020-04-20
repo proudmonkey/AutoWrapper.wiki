@@ -1,6 +1,11 @@
 <details open>
-  <summary>Usage Guidelines</summary>
+  <summary>Getting Started</summary>
+
   * Installation
   * Quick Start
-  * Options Usage 
+</details>
+<details open>
+  <summary>Configuration Guidelines</summary>
+  
+  * ApiVersion
 </details>
