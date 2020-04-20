@@ -5,7 +5,7 @@
   * Quick Start
 </details>
 <details open>
-  <summary>Configuration Guidelines</summary>
+  <summary>Configuration Guide</summary>
   
   * ApiVersion
 </details>
